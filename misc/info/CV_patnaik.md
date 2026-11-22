@@ -127,24 +127,25 @@ B.Sc. in Mathematics, St. Stephen's College, University of Delhi, 2006-2009
 
 ## Media and Policy Writing
 
-1. **India Beyond the Metros: Measuring the Economies of Smaller Cities**. *Ideas for India*, 6 October 2026 (English and Hindi).
-2. **How the GST Created a Formalisation Cascade**, with Aishwarya Kamboj. *Ideas for India*, 6 April 2026; *The Wire*, 7 April 2026.
-3. **Fighting COVID-19 in India**. *LUISS Open*, 11 May 2021 (English and Italian).
-4. **Management Practices Boosted Firm Performance in COVID-19 by Facilitating Remote Work: Evidence from Italy**, with Andrea Lamorgese, Andrea Linarello & Fabiano Schivardi. *VoxEU*, 1 May 2021.
-5. **Just How Big Is India's Creative Economy?** *LiveMint*, 29 June 2020.
-6. **Poverty Beyond Data**. *The Citizen*, 23 May 2020.
-7. **Facebook-Jio Deal Has Reignited Questions on Digital Economy, Centrality of Data**. *Financial Express*, 16 May 2020.
-8. **Ride the Tech Wave**. *Daily Pioneer*, 1 November 2019.
-9. **No Vague Spaces Online**. *Daily Pioneer*, 6 September 2019.
-10. **Policy Uncertainty in Indian E-commerce**. *The Leap Blog*, 27 August 2019.
-11. **Why Women Must Work**. *Daily Pioneer*, 28 June 2019.
-12. **How India Must Fight the Battle Against Piracy**. *Business Standard*, 18 June 2019.
-13. **Management and Productivity in India**. *Ideas for India*, 15 March 2018.
-14. **'Nudging' People to Make Better Choices**. *Business Standard*, 11 October 2017.
-15. **Adding a Piece to the Productivity Puzzle: Management Practices**, with Nick Bloom, Erik Brynjolfsson, Lucia Foster, Ron Jarmin, Itay Saporta-Eksten & John Van Reenen. *VoxEU*, 17 May 2017.
-16. **What Drives Differences in Management?** *Harvard Law School Forum on Corporate Governance and Financial Regulation*, 12 May 2017.
-17. **How to Manage Those Who Manage Our Money**. *Financial Express*, 23 September 2009.
-18. **A Smart Omission of Commission**. *Financial Express*, 15 August 2009.
+1. **Who Owns Frontier Technologies?**, with Mohd Shadab Danish. *The Leap Blog*, 21 November 2026.
+2. **India Beyond the Metros: Measuring the Economies of Smaller Cities**. *Ideas for India*, 6 October 2026 (English and Hindi).
+3. **How the GST Created a Formalisation Cascade**, with Aishwarya Kamboj. *Ideas for India*, 6 April 2026; *The Wire*, 7 April 2026.
+4. **Fighting COVID-19 in India**. *LUISS Open*, 11 May 2021 (English and Italian).
+5. **Management Practices Boosted Firm Performance in COVID-19 by Facilitating Remote Work: Evidence from Italy**, with Andrea Lamorgese, Andrea Linarello & Fabiano Schivardi. *VoxEU*, 1 May 2021.
+6. **Just How Big Is India's Creative Economy?** *LiveMint*, 29 June 2020.
+7. **Poverty Beyond Data**. *The Citizen*, 23 May 2020.
+8. **Facebook-Jio Deal Has Reignited Questions on Digital Economy, Centrality of Data**. *Financial Express*, 16 May 2020.
+9. **Ride the Tech Wave**. *Daily Pioneer*, 1 November 2019.
+10. **No Vague Spaces Online**. *Daily Pioneer*, 6 September 2019.
+11. **Policy Uncertainty in Indian E-commerce**. *The Leap Blog*, 27 August 2019.
+12. **Why Women Must Work**. *Daily Pioneer*, 28 June 2019.
+13. **How India Must Fight the Battle Against Piracy**. *Business Standard*, 18 June 2019.
+14. **Management and Productivity in India**. *Ideas for India*, 15 March 2018.
+15. **'Nudging' People to Make Better Choices**. *Business Standard*, 11 October 2017.
+16. **Adding a Piece to the Productivity Puzzle: Management Practices**, with Nick Bloom, Erik Brynjolfsson, Lucia Foster, Ron Jarmin, Itay Saporta-Eksten & John Van Reenen. *VoxEU*, 17 May 2017.
+17. **What Drives Differences in Management?** *Harvard Law School Forum on Corporate Governance and Financial Regulation*, 12 May 2017.
+18. **How to Manage Those Who Manage Our Money**. *Financial Express*, 23 September 2009.
+19. **A Smart Omission of Commission**. *Financial Express*, 15 August 2009.
 
 ## Teaching
 
