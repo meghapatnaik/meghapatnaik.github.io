@@ -71,13 +71,13 @@ Partnering with the US Census Bureau, we implement a new survey of "structured" 
 ## Working Papers
 
 1\. **The Impact of FDIC Failed Bank Resolutions on Small Business Credit**\
-*Reject and Resubmit, Review of Finance*\
 <button class="abstract-toggle" data-abstract-id="abs-fdic">▷ Abstract</button>
 <div class="abstract-content" id="abs-fdic" style="max-height: 0px;">
 I study the effects of bank failures and house price fluctuations on small business credit in the Great Recession using novel transaction-level data for more than 140,000 micro and small firms in the US. Bank failures lead to declines in credit for small firms for up to six quarters, however, micro firms are not significantly affected by this shock. In contrast, house price fluctuations affect the credit of micro firms but have no significant impact on small firms. My results are consistent with the relative dependence on collateral versus lending relationships for micro and small firms seen in survey data.
 </div>
 *Presentations: Centre for Advanced Financial Research and Learning (2019); Indian Institute of Management (Bangalore), Australian National University (Canberra), Einaudi Institute for Economics and Finance, Bank of Italy (2018); Wharton Finance Department (University of Pennsylvania), Indian School of Business (Hyderabad), Indian Institute of Management (Udaipur), Ashoka University Annual Conference (2017); Stanford University, Department of Economics (2016).*\
-*Funding: Ewing Marion Kauffman Foundation; Kapnick Foundation, Stanford Institute for Economic Policy Research.*
+*Funding: Ewing Marion Kauffman Foundation; Kapnick Foundation, Stanford Institute for Economic Policy Research.*\
+*Reject and Resubmit, Review of Finance*
 
 2\. **Self-Enforcing Tax Design and Supply Chain Formalization: Evidence from India's GST Reform**\
 (with Aishwarya Kamboj)\
@@ -85,15 +85,15 @@ I study the effects of bank failures and house price fluctuations on small busin
 <div class="abstract-content" id="abs-gst" style="max-height: 0px;">
 We study India's 2017 Goods and Services Tax (GST) to examine how self-enforcing tax design generates formalization cascades through supply chains. GST created incentives for formal procurement by allowing input tax credits only for purchases from registered suppliers. Using firm-level data on 12,024 firms, we find that firms at the mean pre-reform exposure to non-creditable taxes increased documented input purchases by 6 percent while reducing tax payments by 8 percent. Effects double over five years, consistent with formalization propagating sequentially upstream—a dynamic pattern that provides the first empirical evidence on the dynamics of VAT-driven formalization cascades. At the aggregate level, large firms' share of national GST collections fell from 46 to 30 percent, implying smaller enterprises entering the formal tax net. The interquartile range of effective tax rates collapsed by 72 percent, reflecting the replacement of heterogeneous cascading taxes with uniform credits.
 </div>
-*Under review*\
-*Presentations: Annual Conference on Economic Growth and Development, Indian Statistical Institute\* (planned).*
+*Presentations: Annual Conference on Economic Growth and Development, Indian Statistical Institute\* (planned).*\
+*Under review*
 
 3\. **Tax, Lies and Red Tape**\
 <button class="abstract-toggle" data-abstract-id="abs-tax">▷ Abstract</button> [CEPR Discussion Paper](research/tax_lies_red_tape.pdf)
 <div class="abstract-content" id="abs-tax" style="max-height: 0px;">
 Do family firms evade tax when enforcement is weak? I combine a measure of ultimate ownership in India with firm-level excise tax payments and statutory rates. Firms with greater family shareholding have lower effective tax rates. To identify differences in compliance, I use year-by-year changes in statutory rates across products. A one-percentage-point increase in the statutory rate for a firm raises the effective rate by 0.14 points for family firms versus 0.20 for other firms. When states introduce e-filing for VAT, the effective rate of family firms rises by 0.82 percentage points relative to other firms, closing half the gap.
 </div>
-*Presentations: Delhi Macroeconomics Workshop, ISI Delhi (2017).*\
+*Presentations: Delhi Macroeconomics Workshop, Indian Statistical Institute, Delhi (2017).*\
 *Funding: International Growth Centre; Stanford Institute for Innovation in Developing Economies.*\
 *Under review*
 
@@ -154,7 +154,7 @@ Environmental, Social, and Governance (ESG) ratings are increasingly significant
 <div class="abstract-content" id="abs-bigindia" style="max-height: 0px;">
 We compare large (50 or more employee) manufacturing establishments in India and the U.S. We find the labor productivity gap among these establishments is substantial relative to the overall gap between all establishments in Indian vs. U.S. manufacturing. Large establishments therefore contribute a major portion of the gap, not just the smaller establishments that have received so much attention. We decompose the gap into management and worker quality, physical capital intensity, allocative efficiency, and a residual. The residual may reflect differences in innovation, as we document differences in residual demand (e.g., product quality and customer base) and new product introductions.
 </div>
-*Presentations: STEG Annual Conference and Theme Workshops, LMU Munich (2025); Empirical Management Conference (Harvard Business School), ACEGD (Indian Statistical Institute), Organizational Economics Summer Symposium (2024).*\
+*Presentations: STEG Annual Conference and Theme Workshops, LMU Munich (2025); Empirical Management Conference (Harvard Business School), Annual Conference on Economic Growth and Development, Indian Statistical Institute, Organizational Economics Summer Symposium (2024).*\
 *Funding: Stanford King Center on Global Development\*; STEG Large Research Grant.*
 
 2\. **Management in India**\
